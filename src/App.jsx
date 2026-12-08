@@ -3,14 +3,19 @@ import './App.css'
 import { podreczniki } from './dane.js'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [listaPodrecznikow, setListaPodrecznikow] = useState(podreczniki);
+
+// function Formularz() {
+
+  
+
 
   return (
     <>
       <div className="container mt-4">
         <div className="row g-4">
           {podreczniki.map((podrecznik, index) => (
-            <div key={index} className="col-12 col-md-6 col-ig-4">
+            <div key={index} className="col-12 col-md-6 col-lg-4">
               <div className="card h-100">
                 <div className="card-body">
                   <h3 className="card-title">{podrecznik.nazwa}</h3>                  
@@ -25,6 +30,8 @@ function App() {
           ))}
         </div>
       </div>
+
+
     </>
   )
 }
