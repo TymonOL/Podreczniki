@@ -22,6 +22,11 @@ function App() {
     console.log(nowy);
   }
 
+  function usunPodrecznik(id) {
+    setListaPodrecznikow(
+      listaPodrecznikow.filter((podrecznik) => podrecznik.id !== id)
+    );
+  }
 
   return (
     <>
@@ -39,6 +44,7 @@ function App() {
                   <p className="card-text">Cena: {podrecznik.cena} zł</p>
                   <p className="card-text">Stan: {podrecznik.stan}</p>
                   <span className="badge bg-secondary ms-2">Sprzedany: {podrecznik.sprzedany ? 'Tak' : 'Nie'}</span>
+                  <button className="btn btn-danger mt-3" onClick={() => usunPodrecznik(podrecznik.id)}>Usuń</button>
                 </div>
               </div>
             </div>
