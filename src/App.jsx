@@ -1,12 +1,18 @@
 import { useState } from 'react'
 import './App.css'
 import { podreczniki } from './dane.js'
+import Naglowek from './components/naglowek.jsx'
+import KartaOgloszenia from './components/KartaOgloszenia.jsx'
+import Formularz from './components/Formularz.jsx'
 
 function App() {
   const [listaPodrecznikow, setListaPodrecznikow] = useState(podreczniki);
 
   return (
     <>
+    <Naglowek />
+    <KartaOgloszenia/>
+    <Formularz/>
       <div className="container mt-4">
         <div className="row g-4">
           {listaPodrecznikow.map((podrecznik) => (
