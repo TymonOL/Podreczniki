@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 
-function Formularz() {
+function Formularz({ onDodaj }) {
 
 
     const [formularz, setFormularz] = useState({
@@ -15,7 +15,7 @@ function Formularz() {
 
     function obsluzSubmit(e) {
         e.preventDefault();
-        console.log(formularz);
+        onDodaj(formularz);
     }
 
     return (
